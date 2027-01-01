@@ -1,0 +1,3 @@
+55df19da9a971ad4b86ed65293bedb6b36962ea342ed85b1458fc51ba9a9e259  scripts/g3_driver_v13.py
+a28147016448f02de53af1be622abf1f51c96144731ef57452b66b05469e106b  scripts/g3_build_v13.sh
+c701fe2907eade186dfff2b680967261c27bbb1b8db47aa5ca679434af6e3dce  scripts/g3_s06_precheck_v13.sh
