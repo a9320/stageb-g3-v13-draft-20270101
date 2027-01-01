@@ -1,0 +1,47 @@
+{
+  "schema_version": "g3-v13-script-binding-v1",
+  "run_id": "g3-r3-20270101",
+  "base_taskbook": "v1.2-FINAL",
+  "base_taskbook_sha256": "a7afa91f719c5b84c8ddf1ca1a58ed8c447dcd77fef3d2cb7187e0f35579d4dc",
+  "new_taskbook": "v1.3",
+  "new_taskbook_file": "外部Docker试跑-阶段B-G3-第2题FlagCommand单题任务书-v1.3-草案-20270101.md",
+  "new_taskbook_sha256": "PENDING_BACKFILL",
+  "authorization_scope": "S06_ONE_ATTEMPT_ONLY",
+  "scripts": {
+    "g3_driver_v13.py": {
+      "file": "scripts/g3_driver_v13.py",
+      "sha256": "55df19da9a971ad4b86ed65293bedb6b36962ea342ed85b1458fc51ba9a9e259"
+    },
+    "g3_build_v13.sh": {
+      "file": "scripts/g3_build_v13.sh",
+      "sha256": "a28147016448f02de53af1be622abf1f51c96144731ef57452b66b05469e106b"
+    },
+    "g3_s06_precheck_v13.sh": {
+      "file": "scripts/g3_s06_precheck_v13.sh",
+      "sha256": "c701fe2907eade186dfff2b680967261c27bbb1b8db47aa5ca679434af6e3dce"
+    }
+  },
+  "script_manifest": {
+    "file": "00-precheck/v13-script-sha256.txt",
+    "sha256": "PENDING_BACKFILL"
+  },
+  "original_scripts": {
+    "g3_driver.py": "6fb08a1d7314df203ccfa569faa710b83a569b77f8073291ad7214c72ff0e2c2",
+    "g3_build.sh": "d8307cd9331ecdee646d1f4b9ff7547c57480ea6e068613f7059bd6575fa3719"
+  },
+  "s06_v13_parameters": {
+    "scope_unit": "g3-06-build-v13",
+    "os_RuntimeMaxSec": 10800,
+    "build_timeout_s": 10740,
+    "term_then_kill_after_s": 45,
+    "scope_margin_s": 60,
+    "keepalive_min_remaining_s": 10920
+  },
+  "historical_attempts": [
+    "attempt1: STOPPED:OP_ZOMBIE_DETECTED",
+    "attempt2: BUILD_FAILED rc=124",
+    "attempt3: BUILD_FAILED rc=124"
+  ],
+  "gpt_rulings": ["GPT建议127 (S06 blocked ruling; direction A)", "GPT建议128 (v1.3 S06 revision spec)"],
+  "status": "DRAFT_NOT_FROZEN_NOT_AUTHORIZED"
+}
